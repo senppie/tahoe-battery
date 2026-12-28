@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct MyApp: App {
+struct TahoeBatteryApp: App {
     #if os(macOS)
     @State private var batteryMonitor = BatteryMonitor()
     @State private var energyMonitor = EnergyMonitor()
